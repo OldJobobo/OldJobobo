@@ -562,6 +562,28 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
+      <a href="https://github.com/OldJobobo/omarchy-moonfang-theme">
+        <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-moonfang-theme/main/preview.png" alt="Moonfang Theme Preview" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/OldJobobo/omarchy-moonfang-theme">Moonfang</a></strong>
+      <br />
+      <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-moonfang-theme?style=flat-square" />
+      <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-moonfang-theme?style=flat-square" />
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/OldJobobo/omarchy-underwater-theme">
+        <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-underwater-theme/main/preview.png" alt="Underwater Theme Preview" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/OldJobobo/omarchy-underwater-theme">Underwater</a></strong>
+      <br />
+      <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-underwater-theme?style=flat-square" />
+      <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-underwater-theme?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-bloom-protocol-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-bloom-protocol-theme/main/preview.png" alt="Bloom Protocol Theme Preview" width="100%" />
       </a>
