@@ -379,6 +379,28 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
+      <a href="https://github.com/OldJobobo/omarchy-aqua-daydream-theme">
+        <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-aqua-daydream-theme/main/preview.png" alt="Aqua Daydream Theme Preview" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/OldJobobo/omarchy-aqua-daydream-theme">Aqua Daydream</a></strong>
+      <br />
+      <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-aqua-daydream-theme?style=flat-square" />
+      <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-aqua-daydream-theme?style=flat-square" />
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/OldJobobo/omarchy-distance-theme">
+        <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-distance-theme/main/preview.png" alt="Distance Theme Preview" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/OldJobobo/omarchy-distance-theme">Distance</a></strong>
+      <br />
+      <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-distance-theme?style=flat-square" />
+      <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-distance-theme?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-dracula-reborn-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-dracula-reborn-theme/main/preview.png" alt="Dracula Reborn Theme Preview" width="100%" />
       </a>
@@ -558,6 +580,28 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <br />
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-dune-messiah-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-dune-messiah-theme?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/OldJobobo/omarchy-sakura-vampire-theme">
+        <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-sakura-vampire-theme/main/preview.png" alt="Sakura Vampire Theme Preview" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/OldJobobo/omarchy-sakura-vampire-theme">Sakura Vampire</a></strong>
+      <br />
+      <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-sakura-vampire-theme?style=flat-square" />
+      <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-sakura-vampire-theme?style=flat-square" />
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/OldJobobo/omarchy-vermillion-road-theme">
+        <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-vermillion-road-theme/main/preview.png" alt="Vermillion Road Theme Preview" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/OldJobobo/omarchy-vermillion-road-theme">Vermillion Road</a></strong>
+      <br />
+      <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-vermillion-road-theme?style=flat-square" />
+      <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-vermillion-road-theme?style=flat-square" />
     </td>
   </tr>
   <tr>
