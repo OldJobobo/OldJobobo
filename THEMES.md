@@ -634,6 +634,18 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
+      <a href="https://github.com/OldJobobo/omarchy-coral-signal-theme">
+        <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-coral-signal-theme/main/preview.png" alt="Coral Signal Theme Preview" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/OldJobobo/omarchy-coral-signal-theme">Coral Signal</a></strong>
+      <br />
+      <em>Two short flashes and a long one. She tugs the loose thread at her cuff. On the far side of the cloth, a little glass machine holds the other end.</em>
+      <br />
+      <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-coral-signal-theme?style=flat-square" />
+      <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-coral-signal-theme?style=flat-square" />
+    </td>
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-glitchcore-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-glitchcore-theme/main/preview.png" alt="Glitchcore Theme Preview" width="100%" />
       </a>
@@ -645,6 +657,8 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-glitchcore-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-glitchcore-theme?style=flat-square" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-the-longest-night-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-the-longest-night-theme/main/preview.png" alt="The Longest Night Theme Preview" width="100%" />
@@ -657,8 +671,6 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-the-longest-night-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-the-longest-night-theme?style=flat-square" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-porchlight-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-porchlight-theme/main/preview.png" alt="Porchlight Theme Preview" width="100%" />
@@ -671,6 +683,8 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-porchlight-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-porchlight-theme?style=flat-square" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-the-last-inch-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-the-last-inch-theme/main/preview.png" alt="The Last Inch Theme Preview" width="100%" />
@@ -683,8 +697,6 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-the-last-inch-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-the-last-inch-theme?style=flat-square" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-weyland-yutani-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-weyland-yutani-theme/master/preview.png" alt="Weyland Yutani Theme Preview" width="100%" />
@@ -695,6 +707,8 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-weyland-yutani-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-weyland-yutani-theme?style=flat-square" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-scooby-doo-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-scooby-doo-theme/master/preview.png" alt="Scooby Doo Theme Preview" width="100%" />
@@ -705,8 +719,6 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-scooby-doo-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-scooby-doo-theme?style=flat-square" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-last-call-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-last-call-theme/master/preview.png" alt="Last Call Theme Preview" width="100%" />
@@ -717,6 +729,8 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-last-call-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-last-call-theme?style=flat-square" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-pinup-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-pinup-theme/master/preview.png" alt="Pinup Theme Preview" width="100%" />
@@ -727,8 +741,6 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-pinup-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-pinup-theme?style=flat-square" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-aonagi-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-aonagi-theme/main/preview.png" alt="Aonagi Theme Preview" width="100%" />
@@ -739,6 +751,8 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-aonagi-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-aonagi-theme?style=flat-square" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-bloom-protocol-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-bloom-protocol-theme/main/preview.png" alt="Bloom Protocol Theme Preview" width="100%" />
@@ -749,8 +763,6 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-bloom-protocol-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-bloom-protocol-theme?style=flat-square" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-zork-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-zork-theme/main/preview.png" alt="Zork Theme Preview" width="100%" />
@@ -761,6 +773,8 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-zork-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-zork-theme?style=flat-square" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-vermillion-road-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-vermillion-road-theme/main/preview.png" alt="Vermillion Road Theme Preview" width="100%" />
@@ -771,8 +785,6 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-vermillion-road-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-vermillion-road-theme?style=flat-square" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-underwater-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-underwater-theme/main/preview.png" alt="Underwater Theme Preview" width="100%" />
@@ -783,6 +795,8 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-underwater-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-underwater-theme?style=flat-square" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-underbough-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-underbough-theme/main/preview.png" alt="Underbough Theme Preview" width="100%" />
@@ -795,8 +809,6 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-underbough-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-underbough-theme?style=flat-square" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-sakura-vampire-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-sakura-vampire-theme/main/preview.png" alt="Sakura Vampire Theme Preview" width="100%" />
@@ -807,6 +819,8 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-sakura-vampire-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-sakura-vampire-theme?style=flat-square" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-occultation-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-occultation-theme/main/preview.png" alt="Occultation Theme Preview" width="100%" />
@@ -819,8 +833,6 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-occultation-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-occultation-theme?style=flat-square" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-neuromancer-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-neuromancer-theme/main/preview.png" alt="Neuromancer Theme Preview" width="100%" />
@@ -831,6 +843,8 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-neuromancer-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-neuromancer-theme?style=flat-square" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-moonfang-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-moonfang-theme/main/preview.png" alt="Moonfang Theme Preview" width="100%" />
@@ -841,8 +855,6 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-moonfang-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-moonfang-theme?style=flat-square" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-last-stop-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-last-stop-theme/main/preview.png" alt="Last Stop Theme Preview" width="100%" />
@@ -853,6 +865,8 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-last-stop-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-last-stop-theme?style=flat-square" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-gehenna-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-gehenna-theme/main/preview.png" alt="Gehenna Theme Preview" width="100%" />
@@ -865,8 +879,6 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-gehenna-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-gehenna-theme?style=flat-square" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-c-b-r-p-n-k-d-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-c-b-r-p-n-k-d-theme/main/preview.png" alt="C B R P N K D Theme Preview" width="100%" />
@@ -879,6 +891,8 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-c-b-r-p-n-k-d-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-c-b-r-p-n-k-d-theme?style=flat-square" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-blacklight-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-blacklight-theme/main/preview.png" alt="Blacklight Theme Preview" width="100%" />
@@ -891,8 +905,6 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-blacklight-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-blacklight-theme?style=flat-square" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-noire-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-noire-theme/master/preview.png" alt="Noire Theme Preview" width="100%" />
@@ -903,6 +915,8 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-noire-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-noire-theme?style=flat-square" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-alpine-60-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-alpine-60-theme/main/preview.png" alt="Alpine 60 Theme Preview" width="100%" />
@@ -915,8 +929,6 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-alpine-60-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-alpine-60-theme?style=flat-square" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-mountain-dew-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-mountain-dew-theme/main/preview.png" alt="Mountain Dew Theme Preview" width="100%" />
@@ -929,6 +941,8 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-mountain-dew-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-mountain-dew-theme?style=flat-square" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-blacula-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-blacula-theme/master/preview.png" alt="Blacula Theme Preview" width="100%" />
@@ -939,8 +953,6 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-blacula-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-blacula-theme?style=flat-square" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/OldJobobo/omarchy-the-black-pharaoh-theme">
         <img src="https://raw.githubusercontent.com/OldJobobo/omarchy-the-black-pharaoh-theme/master/preview.png" alt="The Black Pharaoh Theme Preview" width="100%" />
@@ -951,7 +963,6 @@ This is my personal Omarchy theme gallery: a curated collection of themes I've d
       <img alt="Stars" src="https://img.shields.io/github/stars/OldJobobo/omarchy-the-black-pharaoh-theme?style=flat-square" />
       <img alt="Last Commit" src="https://img.shields.io/github/last-commit/OldJobobo/omarchy-the-black-pharaoh-theme?style=flat-square" />
     </td>
-    <td width="50%" valign="top" align="center"></td>
   </tr>
 </table>
 <!-- themes:novelty:end -->
